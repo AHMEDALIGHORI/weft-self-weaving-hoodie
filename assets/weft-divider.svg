@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 32" width="100%">
+  <defs>
+    <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="rgba(242,239,233,0)" />
+      <stop offset="25%" stop-color="#B5384A" />
+      <stop offset="50%" stop-color="#4A72B8" />
+      <stop offset="75%" stop-color="#3F8867" />
+      <stop offset="100%" stop-color="rgba(242,239,233,0)" />
+    </linearGradient>
+  </defs>
+  <line x1="0" y1="16" x2="1200" y2="16" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+  <path d="M 0 16 Q 300 4 600 16 T 1200 16" fill="none" stroke="url(#divGrad)" stroke-width="1.6">
+    <animate attributeName="d" dur="5s" repeatCount="indefinite"
+      values="M 0 16 Q 300 4 600 16 T 1200 16;
+              M 0 16 Q 300 28 600 16 T 1200 16;
+              M 0 16 Q 300 4 600 16 T 1200 16" />
+  </path>
+</svg>
